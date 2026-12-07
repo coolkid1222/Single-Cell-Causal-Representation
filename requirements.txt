@@ -1,0 +1,14 @@
+# Models 2–3 | Python 3.11
+# Core scientific and representation-learning dependencies.
+# Not a fully verified environment lockfile.
+numpy
+scipy
+pandas
+scikit-learn
+torch
+anndata
+scanpy
+matplotlib
+seaborn
+POT
+jupyter

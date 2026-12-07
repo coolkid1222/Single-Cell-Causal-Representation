@@ -1,0 +1,12 @@
+# Model 1 | Python 3.9
+# Core versions from the working environment; remaining dependencies unpinned.
+numpy==2.0.2
+pandas==2.3.3
+scikit-learn>=1.6,<1.7
+anndata==0.10.9
+scanpy==1.10.3
+cinemaot==0.0.5
+scipy
+statsmodels
+matplotlib
+jupyter
