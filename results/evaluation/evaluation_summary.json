@@ -1,0 +1,19 @@
+{
+    "model": "CINEMA-OT",
+    "total_transport_mass": 1.0000000000000009,
+    "row_marginal_l1_error": 0.08203456232873477,
+    "column_marginal_l1_error": 1.2452061950996018e-16,
+    "pca_treatment_auc": 0.9568708057223321,
+    "confounder_treatment_auc": 0.6818280569907651,
+    "pca_cell_type_balanced_accuracy": 0.9349623237011915,
+    "confounder_cell_type_balanced_accuracy": 0.9343996167814778,
+    "cell_type_agreement": 0.817069981821367,
+    "independent_matching_agreement": 0.23397819860298394,
+    "mean_maximum_weight": 0.2945821611278285,
+    "mean_normalized_entropy": 0.3972886400310745,
+    "mean_effective_matches": 66.86408520801331,
+    "mean_smd_before": 0.13043691217899323,
+    "mean_smd_after": 0.10272847051103341,
+    "treatment_effect_mean": 0.046283255576975324,
+    "treatment_effect_std": 1.1420542617550133
+}

@@ -1,0 +1,11 @@
+{
+    "obs_label": "perturbation",
+    "ref_label": "IFNb",
+    "expr_label": "No stimulation",
+    "dim": 20,
+    "thres": 0.5,
+    "smoothness": 1e-05,
+    "eps": 0.001,
+    "mode": "parametric",
+    "preweight_label": "cell_type0528"
+}

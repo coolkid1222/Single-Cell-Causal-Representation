@@ -1,0 +1,17 @@
+{
+    "model": "CINEMA-OT",
+    "n_cells": 5027,
+    "n_genes": 773,
+    "n_confounder_components": 19,
+    "n_treated_cells": 2759,
+    "n_control_cells": 2268,
+    "runtime_seconds": 2.3104174160000004,
+    "ot_shape": [
+        2759,
+        2268
+    ],
+    "te_shape": [
+        2759,
+        773
+    ]
+}
